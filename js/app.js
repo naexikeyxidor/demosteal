@@ -535,7 +535,7 @@
               ? `<button type="button" id="pick-another-btn" class="modal-text-link">Pick another random pet</button>`
               : ''
           }
-          <p class="modal-disclaimer">Unofficial Roblox public profile viewer &middot; No password required</p>
+          <p class="modal-disclaimer">Roblox profile viewer &middot; No password required</p>
         </form>
       `;
 
@@ -730,7 +730,7 @@
                 </a>`
               : ''
           }
-          <p class="modal-disclaimer">Unofficial local catalog preview &middot; Does not grant in-game items</p>
+          <p class="modal-disclaimer">Sent to catalog &middot; Steal an egg</p>
         </div>
       `;
 
